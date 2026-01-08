@@ -1,0 +1,218 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\windowsapplication1\\frmutama.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\frmutama.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|c:\\users\\user\\downloads\\iman shop\\iman program\\windowsapplication1\\frmutama.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\frmutama.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\windowsapplication1\\frmutama.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\frmutama.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|c:\\users\\user\\downloads\\iman shop\\iman program\\windowsapplication1\\frmlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\frmlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|c:\\users\\user\\downloads\\iman shop\\iman program\\windowsapplication1\\formsettingdb.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\formsettingdb.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\windowsapplication1\\views\\purchase\\frmpurchase.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\views\\purchase\\frmpurchase.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\windowsapplication1\\views\\report\\purchase\\formpurchasereport.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\views\\report\\purchase\\formpurchasereport.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\windowsapplication1\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\windowsapplication1\\views\\items\\frmlistitem.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\views\\items\\frmlistitem.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\windowsapplication1\\views\\items\\frmiteminput.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\views\\items\\frmiteminput.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\windowsapplication1\\views\\category\\frmaddcategory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\views\\category\\frmaddcategory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\windowsapplication1\\views\\sale\\frmsale.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\views\\sale\\frmsale.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\windowsapplication1\\views\\report\\sales\\formsalesreport.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{345B4266-4E1F-4EA6-B1EC-6CDBE4DB182F}|WindowsApplication1\\WindowsApplication1.vbproj|solutionrelative:windowsapplication1\\views\\report\\sales\\formsalesreport.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmUtama.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\WindowsApplication1\\frmUtama.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\frmUtama.vb",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\WindowsApplication1\\frmUtama.vb [Design]",
+              "RelativeToolTip": "WindowsApplication1\\frmUtama.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-05T15:27:30.446Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmUtama.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\WindowsApplication1\\frmUtama.Designer.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\frmUtama.Designer.vb",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\WindowsApplication1\\frmUtama.Designer.vb",
+              "RelativeToolTip": "WindowsApplication1\\frmUtama.Designer.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-08T20:07:34.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmLogin.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\WindowsApplication1\\frmLogin.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\frmLogin.vb",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\WindowsApplication1\\frmLogin.vb [Design]",
+              "RelativeToolTip": "WindowsApplication1\\frmLogin.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-08T20:04:07.44Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\WindowsApplication1\\App.config",
+              "RelativeDocumentMoniker": "WindowsApplication1\\App.config",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\WindowsApplication1\\App.config",
+              "RelativeToolTip": "WindowsApplication1\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-05T15:24:35.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmItemInput.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\WindowsApplication1\\views\\items\\frmItemInput.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\views\\items\\frmItemInput.vb",
+              "ToolTip": "D:\\Yansha\\Projects\\Code Project\\MID\\UAS Pemrograman Desktop\\WindowsApplication1\\WindowsApplication1\\views\\items\\frmItemInput.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-02T21:02:45.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmListItem.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\WindowsApplication1\\views\\items\\frmListItem.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\views\\items\\frmListItem.vb",
+              "ToolTip": "D:\\Yansha\\Projects\\Code Project\\MID\\UAS Pemrograman Desktop\\WindowsApplication1\\WindowsApplication1\\views\\items\\frmListItem.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-02T21:02:44.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormPurchaseReport.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\WindowsApplication1\\views\\Report\\purchase\\FormPurchaseReport.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\views\\Report\\purchase\\FormPurchaseReport.vb",
+              "ToolTip": "D:\\Yansha\\Projects\\Code Project\\MID\\UAS Pemrograman Desktop\\WindowsApplication1\\WindowsApplication1\\views\\Report\\purchase\\FormPurchaseReport.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-02T21:02:42.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormSettingDB.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\WindowsApplication1\\FormSettingDB.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\FormSettingDB.vb",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\WindowsApplication1\\FormSettingDB.vb [Design]",
+              "RelativeToolTip": "WindowsApplication1\\FormSettingDB.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-02T20:54:53.734Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmPurchase.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\WindowsApplication1\\views\\purchase\\frmPurchase.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\views\\purchase\\frmPurchase.vb",
+              "ToolTip": "D:\\Yansha\\Projects\\Code Project\\MID\\UAS Pemrograman Desktop\\WindowsApplication1\\WindowsApplication1\\views\\purchase\\frmPurchase.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-02T21:02:56.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmAddCategory.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\WindowsApplication1\\views\\category\\frmAddCategory.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\views\\category\\frmAddCategory.vb",
+              "ToolTip": "D:\\Yansha\\Projects\\Code Project\\MID\\UAS Pemrograman Desktop\\WindowsApplication1\\WindowsApplication1\\views\\category\\frmAddCategory.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-02T21:02:50.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmSale.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\WindowsApplication1\\views\\sale\\frmSale.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\views\\sale\\frmSale.vb",
+              "ToolTip": "D:\\Yansha\\Projects\\Code Project\\MID\\UAS Pemrograman Desktop\\WindowsApplication1\\WindowsApplication1\\views\\sale\\frmSale.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-02T21:02:59.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormSalesReport.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\WindowsApplication1\\views\\Report\\sales\\FormSalesReport.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\views\\Report\\sales\\FormSalesReport.vb",
+              "ToolTip": "D:\\Yansha\\Projects\\Code Project\\MID\\UAS Pemrograman Desktop\\WindowsApplication1\\WindowsApplication1\\views\\Report\\sales\\FormSalesReport.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-02T21:02:40.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmUtama.vb",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\WindowsApplication1\\frmUtama.vb",
+              "RelativeDocumentMoniker": "WindowsApplication1\\frmUtama.vb",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Iman Shop\\Iman Program\\WindowsApplication1\\frmUtama.vb",
+              "RelativeToolTip": "WindowsApplication1\\frmUtama.vb",
+              "ViewState": "AgIAACwAAAAAAAAAAAAiwDQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-01-02T20:56:35.338Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
